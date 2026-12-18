@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="86" viewBox="0 0 86 86">
+  <title>Synthient CLI</title>
+  <style>
+    svg { fill: #30363d; }
+    @media (prefers-color-scheme: dark) {
+      svg { fill: #e6edf3; }
+    }
+  </style>
+  <svg x="26" y="14" width="34" height="34" viewBox="0 0 40 40">
+    <path fill-rule="evenodd" d="M5 4h30a4 4 0 0 1 4 4v24a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Zm5.1 7.4L8 13.6l6.4 6.4L8 26.4l2.1 2.2 8.6-8.6-8.6-8.6ZM20 25v3h12v-3H20Z"/>
+  </svg>
+  <text x="50%" y="71" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="500">CLI</text>
+</svg>
