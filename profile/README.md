@@ -2,7 +2,7 @@
   <a href="https://synthient.com"><img src="./logo.svg" width="186" alt="Synthient"></a>
 </p>
 
-<p align="center">Detect residential proxies, VPNs, and botnets in real time with Synthient’s IP intelligence API.</p>
+<p align="center">The largest Botnet and VPN tracking platform. Protecting the largest Fortune 100 companies.</p>
 
 <p align="center">
   <a href="https://github.com/synthient/synthient-node"><img src="./javascript.svg" width="86" alt="JavaScript / TypeScript SDK" title="JavaScript / TypeScript SDK"></a>
